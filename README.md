@@ -72,47 +72,67 @@ JBoss is a division of Red Hat providing open source middleware and application 
 
 Everything profiled for JBoss is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jboss/](https://apis.io/providers/jboss/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
 - [JBoss EAP Management API](https://apis.io/apis/jboss/jboss-eap-management-api/) — RESTful management API for JBoss Enterprise Application Platform (EAP) administration and monitoring of server configuration, deployments, and runtime state.
 - [WildFly REST API](https://apis.io/apis/jboss/wildfly-rest-api/) — RESTful interface for WildFly (the community version of JBoss EAP) server management, deployments, and runtime configuration.
 - [JBoss Data Grid REST API](https://apis.io/apis/jboss/jboss-data-grid-rest-api/) — REST API for distributed in-memory caching with JBoss Data Grid (Red Hat Data Grid), based on the Infinispan project.
 - [Keycloak Admin REST API](https://apis.io/apis/jboss/keycloak-admin-rest-api/) — Administration REST API for Keycloak identity and access management, supporting OAuth2, OpenID Connect, and SAML for SSO scenarios.
 - [JBoss Fuse REST DSL](https://apis.io/apis/jboss/jboss-fuse-rest-dsl/) — REST DSL for Apache Camel integration in JBoss Fuse, enabling definition of REST endpoints and routes for enterprise integration patterns.
+- [JBoss API](https://apis.io/apis/jboss/jboss-api/) — JBoss API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-23); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostTodoBackendRequest](https://apis.io/schemas/jboss/jboss-post-todo-backend-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Jboss Context](https://apis.io/jsonld/jboss/jboss-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [JBoss API Rules](https://apis.io/rules/jboss/jboss-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Jboss Domain Security](https://apis.io/security/jboss/jboss-domain-security/)
-- [Jboss Vulnerability Disclosure](https://apis.io/security/jboss/jboss-vulnerability-disclosure/)
+- [JBoss Domain Security](https://apis.io/security/jboss/jboss-domain-security/)
+- [JBoss Vulnerability Disclosure](https://apis.io/security/jboss/jboss-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Jboss Plans Pricing](https://apis.io/plans/jboss/jboss-plans-pricing/)
+- [JBoss Plans Pricing](https://apis.io/plans/jboss/jboss-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Jboss Rate Limits](https://apis.io/rate-limits/jboss/jboss-rate-limits/)
+- [JBoss Rate Limits](https://apis.io/rate-limits/jboss/jboss-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Jboss Finops](https://apis.io/finops/jboss/jboss-finops/)
+- [JBoss Finops](https://apis.io/finops/jboss/jboss-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
+- [Website](https://www.jboss.org)
 - [Getting started](https://www.jboss.org/get-started/)
 - [Support](https://access.redhat.com/support/)
 - [Blog](https://www.redhat.com/en/blog)
@@ -120,9 +140,51 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 26.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 28.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 6.4 |
+
+**Agent readiness 15.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/jboss/](https://apis.io/providers/jboss/).
 
 ## How this profile is made
 
